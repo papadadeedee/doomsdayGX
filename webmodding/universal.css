@@ -1,0 +1,51 @@
+
+/* DOOMSDAY - Black and Emerald Web Theme */
+
+:root {
+    color-scheme: dark !important;
+    accent-color: #00e676 !important;
+    scrollbar-color: #008f4c #000000 !important;
+}
+
+html, body {
+    background-color: #000000 !important;
+    color: #e5e5e5 !important;
+}
+
+a {
+    color: #00e676 !important;
+}
+
+button, input, select, textarea {
+    background-color: #101010 !important;
+    color: #e5e5e5 !important;
+    border-color: #008f4c !important;
+}
+
+button:hover {
+    border-color: #00e676 !important;
+    box-shadow: 0 0 8px #00e67655 !important;
+}
+
+::selection {
+    background-color: #008f4c !important;
+    color: #ffffff !important;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #008f4c;
+    border-radius: 8px;
+}
+
+:focus-visible {
+    outline: 2px solid #00e676 !important;
+}

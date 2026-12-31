@@ -3,7 +3,7 @@
     "manifest_version": 3,
     "name": "DOOMSDAY",
     "description": "The world belongs to Doom.",
-    "version": "1.2",
+    "version": "1.3",
     "icons": {
         "512": "icon_512.png"
     },
@@ -13,6 +13,18 @@
     "mod": {
         "schema_version": 2,
         "payload": {
+            "page_styles": [
+                {
+                    "id": "doom_web",
+                    "name": "Black and Emerald",
+                    "css": [
+                        "webmodding/universal.css"
+                    ],
+                    "matches": [
+                        "*://*/*"
+                    ]
+                }
+            ],
             "shaders": [
                 {
                     "id": "dark_sorcery",
@@ -89,4 +101,3 @@
         }
     }
 }
-
