@@ -3,7 +3,7 @@
     "manifest_version": 3,
     "name": "DOOMSDAY",
     "description": "The world belongs to Doom.",
-    "version": "1.4",
+    "version": "1.6",
     "icons": {
         "512": "icon_512.png"
     },
@@ -13,6 +13,27 @@
     "mod": {
         "schema_version": 2,
         "payload": {
+            "browser_sounds": [
+                {
+                    "id": "doom_browser",
+                    "name": "Doom's Interface",
+                    "sounds": {
+                        "CLICK": ["browser/click.wav"],
+                        "IMPORTANT_CLICK": ["browser/download.wav"],
+                        "HOVER": ["browser/hover.wav"],
+                        "HOVER_UP": ["browser/hover.wav"],
+                        "TAB_INSERT": ["browser/tab_open.wav"],
+                        "TAB_CLOSE": ["browser/tab_close.wav"],
+                        "TAB_SLASH": ["browser/tab_close.wav"],
+                        "SWITCH_TOGGLE": ["browser/tab_switch.wav"],
+                        "FEATURE_SWITCH_ON": ["browser/tab_open.wav"],
+                        "FEATURE_SWITCH_OFF": ["browser/tab_close.wav"],
+                        "LIMITER_ON": ["browser/tab_open.wav"],
+                        "LIMITER_OFF": ["browser/tab_close.wav"],
+                        "LEVEL_UPGRADE": ["browser/download.wav"]
+                    }
+                }
+            ],
             "keyboard_sounds": [
                 {
                     "id": "doom_keyboard",
@@ -78,7 +99,7 @@
             "wallpaper": [
                 {
                     "id": "doom_wallpaper",
-                    "name": "Doctor Doom",
+                    "name": "Doctor Doom - Static",
                     "dark": {
                         "image": "wallpaper.jpg",
                         "text_color": "#FFFFFF",
@@ -86,6 +107,22 @@
                     },
                     "light": {
                         "image": "wallpaper.jpg",
+                        "text_color": "#FFFFFF",
+                        "text_shadow": "#000000"
+                    }
+                },
+                {
+                    "id": "doom_live_wallpaper",
+                    "name": "Doctor Doom - Animated",
+                    "dark": {
+                        "image": "wallpaper.mp4",
+                        "first_frame": "first_frame.png",
+                        "text_color": "#FFFFFF",
+                        "text_shadow": "#000000"
+                    },
+                    "light": {
+                        "image": "wallpaper.mp4",
+                        "first_frame": "first_frame.png",
                         "text_color": "#FFFFFF",
                         "text_shadow": "#000000"
                     }
