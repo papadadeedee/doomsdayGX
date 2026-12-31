@@ -3,6 +3,9 @@
     "name": "DOOMSDAY",
     "description": "The world belongs to Doom.",
     "version": "1.0",
+    "icons": {
+        "512": "icon_512.png"
+    },
     "developer": {
         "name": "DOOMSDAY"
     },
@@ -19,6 +22,32 @@
                     "image": "wallpaper.jpg",
                     "text_color": "#FFFFFF",
                     "text_shadow": "#000000"
+                }
+            },
+            "theme": {
+                "dark": {
+                    "gx_accent": {
+                        "h": 145,
+                        "s": 85,
+                        "l": 55
+                    },
+                    "gx_secondary_base": {
+                        "h": 150,
+                        "s": 35,
+                        "l": 10
+                    }
+                },
+                "light": {
+                    "gx_accent": {
+                        "h": 145,
+                        "s": 85,
+                        "l": 45
+                    },
+                    "gx_secondary_base": {
+                        "h": 150,
+                        "s": 35,
+                        "l": 15
+                    }
                 }
             }
         }
