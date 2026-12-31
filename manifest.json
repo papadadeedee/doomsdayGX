@@ -1,3 +1,4 @@
+
 {
     "manifest_version": 3,
     "name": "DOOMSDAY",
@@ -12,6 +13,9 @@
     "mod": {
         "schema_version": 1,
         "payload": {
+            "background_music": [
+                "music/doctor_doom.mp3"
+            ],
             "wallpaper": {
                 "dark": {
                     "image": "wallpaper.jpg",
