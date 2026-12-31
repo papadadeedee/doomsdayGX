@@ -1,0 +1,26 @@
+{
+    "manifest_version": 3,
+    "name": "DOOMSDAY",
+    "description": "The world belongs to Doom.",
+    "version": "1.0",
+    "developer": {
+        "name": "DOOMSDAY"
+    },
+    "mod": {
+        "schema_version": 1,
+        "payload": {
+            "wallpaper": {
+                "dark": {
+                    "image": "wallpaper.jpg",
+                    "text_color": "#FFFFFF",
+                    "text_shadow": "#000000"
+                },
+                "light": {
+                    "image": "wallpaper.jpg",
+                    "text_color": "#FFFFFF",
+                    "text_shadow": "#000000"
+                }
+            }
+        }
+    }
+}
