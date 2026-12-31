@@ -3,7 +3,7 @@
     "manifest_version": 3,
     "name": "DOOMSDAY",
     "description": "The world belongs to Doom.",
-    "version": "1.0",
+    "version": "1.1",
     "icons": {
         "512": "icon_512.png"
     },
@@ -11,49 +11,71 @@
         "name": "DOOMSDAY"
     },
     "mod": {
-        "schema_version": 1,
+        "schema_version": 2,
         "payload": {
-            "background_music": [
-                "music/doctor_doom.mp3"
+            "splash_screen": [
+                {
+                    "id": "doom_intro",
+                    "name": "DOOMSDAY Startup",
+                    "path": "splash/intro.mp4"
+                }
             ],
-            "wallpaper": {
-                "dark": {
-                    "image": "wallpaper.jpg",
-                    "text_color": "#FFFFFF",
-                    "text_shadow": "#000000"
-                },
-                "light": {
-                    "image": "wallpaper.jpg",
-                    "text_color": "#FFFFFF",
-                    "text_shadow": "#000000"
+            "background_music": [
+                {
+                    "id": "doom_music",
+                    "name": "The End of the World",
+                    "tracks": [
+                        "music/doctor_doom.mp3"
+                    ]
                 }
-            },
-            "theme": {
-                "dark": {
-                    "gx_accent": {
-                        "h": 145,
-                        "s": 85,
-                        "l": 55
+            ],
+            "wallpaper": [
+                {
+                    "id": "doom_wallpaper",
+                    "name": "Doctor Doom",
+                    "dark": {
+                        "image": "wallpaper.jpg",
+                        "text_color": "#FFFFFF",
+                        "text_shadow": "#000000"
                     },
-                    "gx_secondary_base": {
-                        "h": 150,
-                        "s": 35,
-                        "l": 10
-                    }
-                },
-                "light": {
-                    "gx_accent": {
-                        "h": 145,
-                        "s": 85,
-                        "l": 45
-                    },
-                    "gx_secondary_base": {
-                        "h": 150,
-                        "s": 35,
-                        "l": 15
+                    "light": {
+                        "image": "wallpaper.jpg",
+                        "text_color": "#FFFFFF",
+                        "text_shadow": "#000000"
                     }
                 }
-            }
+            ],
+            "theme": [
+                {
+                    "id": "doom_theme",
+                    "name": "Emerald Green",
+                    "dark": {
+                        "gx_accent": {
+                            "h": 145,
+                            "s": 85,
+                            "l": 55
+                        },
+                        "gx_secondary_base": {
+                            "h": 150,
+                            "s": 35,
+                            "l": 10
+                        }
+                    },
+                    "light": {
+                        "gx_accent": {
+                            "h": 145,
+                            "s": 85,
+                            "l": 45
+                        },
+                        "gx_secondary_base": {
+                            "h": 150,
+                            "s": 35,
+                            "l": 15
+                        }
+                    }
+                }
+            ]
         }
     }
 }
+
